@@ -1,6 +1,6 @@
 # Task Management App
 
-Ứng dụng quản lý công việc đơn giản được xây dựng bằng **React + Vite**, phục vụ mục đích luyện tập và ứng tuyển vị trí **Frontend Developer**.
+Ứng dụng quản lý công việc đơn giản được xây dựng bằng **React + Vite**
 
 ---
 
